@@ -350,7 +350,7 @@ ServerEvents.recipes((event) =>{
         'AAAFFFAAA',
         ],
         result: {
-        item: 'gregecore:avaritia_wand_of_puppetry'
+        item: 'woa:wand_of_awakening'
         },
         show_notification: true,
         tier: 4,

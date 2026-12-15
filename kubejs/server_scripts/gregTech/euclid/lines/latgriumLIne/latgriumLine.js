@@ -46,6 +46,18 @@ ServerEvents.recipes((event) => {
         )
         .EUt(GTValues.VA[GTValues.UIV])
         .duration(200)
+        .circuit(1)
+
+    event.recipes.gtceu.auxillaryfiltrator()
+        .itemInputs(
+            '16x gtceu:particle_nu_dust'
+        )
+        .itemOutputs(
+            '16x gtceu:element_356_dust'
+        )
+        .EUt(GTValues.VA[GTValues.UIV])
+        .duration(300)
+        .circuit(16)
 
     event.recipes.gtceu.electric_blast_furnace()
         .itemInputs(

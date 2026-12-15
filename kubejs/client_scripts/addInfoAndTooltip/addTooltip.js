@@ -510,7 +510,7 @@ ItemEvents.tooltip((event) => {
 
     event.addAdvanced(
         [
-            'gregecore:avaritia_wand_of_puppetry'
+            'woa:wand_of_awakening'
         ],
         (item, advanced, text) => {
             if(!event.shift){
