@@ -1,0 +1,11 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "christmas"
+	group: "11FCFA418C37D834"
+	id: "0FBE2FADFF57709B"
+	order_index: 0
+	quest_links: [ ]
+	quests: [ ]
+	title: "Christmas"
+}

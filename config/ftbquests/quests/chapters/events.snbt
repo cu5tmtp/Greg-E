@@ -6,7 +6,7 @@
 	group: "11FCFA418C37D834"
 	icon: "kubejs:animated/halloweentoken"
 	id: "78C447E1C6EBD8F8"
-	order_index: 0
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{

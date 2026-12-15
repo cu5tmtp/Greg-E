@@ -1,0 +1,71 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "kadath"
+	group: "676EB8AAF4E726B1"
+	icon: "gregecore:chrono_stasis_anchor"
+	id: "0D8D642EEFA74E3C"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [""]
+			id: "1754DF22C7551B41"
+			tasks: [{
+				id: "3BF3D82BABF9CB93"
+				item: "gregecore:chrono_stasis_anchor"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -1.0d
+		}
+		{
+			id: "64C7F9A9378B5847"
+			tasks: [{
+				id: "1F7DC20572397392"
+				item: "gregecore:kadath_research_base"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 3.5d
+		}
+		{
+			id: "66FC373C0C285D5A"
+			tasks: [{
+				dimension: "gregecore:sun"
+				id: "58DD67488697FA85"
+				type: "dimension"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			id: "05659E5E74019094"
+			tasks: [{
+				id: "33E02699D1A53337"
+				item: "gregecore:solaris_reficere"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 3.5d
+		}
+		{
+			id: "718802426EAA712F"
+			tasks: [
+				{
+					id: "6657C0D4FD3CB733"
+					item: "gregecore:research_supercomputer"
+					type: "item"
+				}
+				{
+					id: "5416157C9757B572"
+					item: "gregecore:containment_laboratory"
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 5.0d
+		}
+	]
+	title: "Kadath"
+}

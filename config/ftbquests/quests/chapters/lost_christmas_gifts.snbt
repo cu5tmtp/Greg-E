@@ -1,0 +1,11 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "lost_christmas_gifts"
+	group: "2026A59B64B34899"
+	id: "302E169BDA37514D"
+	order_index: 1
+	quest_links: [ ]
+	quests: [ ]
+	title: "Lost Christmas Gifts"
+}
